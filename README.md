@@ -1,12 +1,13 @@
-# What Limits Few-Step Diffusion Bridge Sampling? (AAAI 2027)
+# What Limits Few-Step Diffusion Bridge Sampling? 
+(AAAI 2027 accepted)
 
 [![AAAI 2027](https://img.shields.io/badge/AAAI-2027-blue)](https://aaai.org/conference/aaai/aaai-27/)
 [![OpenReview](https://img.shields.io/badge/OpenReview-Paper-8c1b13)](https://openreview.net/forum?id=w590UPtWw8)
 <!-- [![arXiv](https://img.shields.io/badge/arXiv-XXXX.XXXXX-b31b1b)](https://arxiv.org/abs/XXXX.XXXXX) -->
 
 **What Limits Few-Step Diffusion Bridge Sampling?**<br>
-Sankarshana Venugopal, Mohammad Mostafavi, Jonghyun Choi<br>
-Seoul National University
+> [Sankarshana Venugopal](mailto:sankarshana.v@gmail.com), [Mohammad Mostafavi](mailto:mostafavi.isfahani@gmail.com), [Jonghyun Choi](mailto:jonghyunchoi@snu.ac.kr)  
+> Seoul National University  
 
 <p align="center">
   <img src="images/teaser.png" width="60%"><br>
