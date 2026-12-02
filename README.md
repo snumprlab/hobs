@@ -45,11 +45,12 @@ All samplers use identical checkpoints, the same Karras schedule and 8 NFEs (see
 
 ## Related Work from Our Group
 
-- [DBMSolver: A Training-free Diffusion Bridge Sampler for High-Quality Image-to-Image Translation](https://github.com/snumprlab/dbmsolver) (CVPR 2026)
+- [DBMSolver: A Training-free Diffusion Bridge Sampler for High-Quality Image-to-Image Translation](https://github.com/snumprlab/dbmsolver) (CVPR 2026).
 
 ## Acknowledgement
 
-This work was partly supported by the InnoCORE program (26-InnoCORE-01).
+This work was supported by the InnoCORE program of the Ministry of Science and ICT ( 26-InnoCORE-01 ).
+본 연구는 과학기술정보통신부에서 지원하는 과학기술원 InnoCORE 사업에 의해 수행되었습니다.(26-InnoCORE-01).
 
 ## Citation
 
